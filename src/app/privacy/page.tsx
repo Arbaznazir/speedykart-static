@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — SpeedyKart",
@@ -15,15 +16,18 @@ export default function PrivacyPolicyPage() {
           <h1 className="text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
             Privacy Policy
           </h1>
-          <p className="mt-4 text-muted-foreground">
-            Last updated: April 2025
+          <p className="mt-2 text-sm text-muted-foreground">
+            SpeedyKart Customer App
+          </p>
+          <p className="mt-1 text-muted-foreground">
+            Effective Date: April 2025
           </p>
         </div>
       </section>
 
       {/* ── Body ── */}
       <section className="bg-white py-16">
-        <article className="prose-headings:font-bold prose-headings:text-gray-900 prose-p:leading-relaxed prose-p:text-muted-foreground prose-li:text-gray-700 mx-auto max-w-3xl px-6">
+        <article className="mx-auto max-w-3xl px-6">
           {/* 1 */}
           <h2 className="text-2xl font-bold text-gray-900">1. Introduction</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">
@@ -164,15 +168,44 @@ export default function PrivacyPolicyPage() {
           <p className="mt-3 leading-relaxed text-muted-foreground">
             For any privacy-related concerns, contact:
           </p>
-          <p className="mt-2 font-semibold text-gray-900">
-            Email:{" "}
-            <a
-              href="mailto:support@speedykart.com"
-              className="text-primary underline decoration-primary/30 underline-offset-2 transition-colors hover:text-primary-dark"
+          <div className="mt-4 space-y-1 text-gray-700">
+            <p>
+              <strong className="font-semibold text-gray-900">Email:</strong>{" "}
+              <a
+                href="mailto:info@thespeedykart.com"
+                className="text-primary underline decoration-primary/30 underline-offset-2 transition-colors hover:text-primary-dark"
+              >
+                info@thespeedykart.com
+              </a>
+            </p>
+            <p>
+              <strong className="font-semibold text-gray-900">
+                Company:
+              </strong>{" "}
+              Emminerr World Pvt Ltd
+            </p>
+            <p>
+              <strong className="font-semibold text-gray-900">
+                Address:
+              </strong>{" "}
+              Tral, Pulwama 192123, Jammu &amp; Kashmir, India
+            </p>
+          </div>
+
+          <hr className="my-10 border-gray-100" />
+
+          {/* Delivery partner link */}
+          <div className="rounded-2xl border border-orange-200 bg-orange-50/50 px-6 py-5 text-center">
+            <p className="text-sm text-muted-foreground">
+              Looking for the delivery partner privacy policy?
+            </p>
+            <Link
+              href="/privacy/delivery"
+              className="mt-2 inline-block text-base font-semibold text-orange-600 underline decoration-orange-300 underline-offset-2 transition-colors hover:text-orange-700"
             >
-              support@speedykart.com
-            </a>
-          </p>
+              SpeedyKart Delivery App Privacy Policy →
+            </Link>
+          </div>
         </article>
       </section>
     </>

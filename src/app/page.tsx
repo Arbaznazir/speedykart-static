@@ -10,12 +10,11 @@ import {
   Bike,
   Store,
   Star,
-  ArrowRight,
   Radio,
   Banknote,
   MapPinned,
 } from "lucide-react";
-import Link from "next/link";
+import { PlayStoreBadge, AppStoreBadge } from "@/components/StoreBadges";
 
 export default function Home() {
   return (
@@ -34,22 +33,8 @@ export default function Home() {
           </p>
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-            <Link
-              href="https://play.google.com/store/apps/details?id=com.speedy.speedycustomer"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-primary px-8 py-3.5 text-base font-semibold text-white shadow-lg shadow-green-200 transition-all hover:bg-primary-dark hover:shadow-xl"
-            >
-              Order Now <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link
-              href="https://apps.apple.com/in/app/the-speedykart/id6523429465"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border-2 border-primary px-8 py-3.5 text-base font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
-            >
-              Download App
-            </Link>
+            <PlayStoreBadge />
+            <AppStoreBadge />
           </div>
 
           {/* Trust signals */}
@@ -295,23 +280,9 @@ export default function Home() {
           <p className="mt-4 text-lg text-green-100">
             Download the app or place your first order now.
           </p>
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-5">
-            <Link
-              href="https://play.google.com/store/apps/details?id=com.speedy.speedycustomer"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 text-base font-semibold text-primary shadow-lg transition-all hover:bg-gray-100"
-            >
-              Google Play <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link
-              href="https://apps.apple.com/in/app/the-speedykart/id6523429465"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border-2 border-white px-8 py-3.5 text-base font-semibold text-white transition-colors hover:bg-white hover:text-primary"
-            >
-              App Store
-            </Link>
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+            <PlayStoreBadge />
+            <AppStoreBadge />
           </div>
         </div>
       </section>

@@ -18,6 +18,10 @@ export const metadata: Metadata = {
   title: "SpeedyKart — Fast Delivery Across Kashmir",
   description:
     "Order food, groceries, and essentials with real-time tracking, flexible payments, and reliable delivery across Kashmir.",
+  icons: {
+    icon: "/speedykart.jpeg",
+    apple: "/speedykart.jpeg",
+  },
 };
 
 export default function RootLayout({

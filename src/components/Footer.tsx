@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -7,7 +8,16 @@ export default function Footer() {
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
-            <h3 className="text-lg font-bold text-primary">SpeedyKart</h3>
+            <div className="flex items-center gap-2">
+              <Image
+                src="/speedykart.jpeg"
+                alt="SpeedyKart logo"
+                width={32}
+                height={32}
+                className="rounded-lg"
+              />
+              <h3 className="text-lg font-bold text-primary">SpeedyKart</h3>
+            </div>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               Fast delivery across Kashmir — food, groceries, and essentials at
               your doorstep.
@@ -57,13 +67,14 @@ export default function Footer() {
             <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
               <li>
                 <a
-                  href="mailto:support@speedykart.com"
+                  href="mailto:info@thespeedykart.com"
                   className="transition-colors hover:text-primary"
                 >
-                  support@speedykart.com
+                  info@thespeedykart.com
                 </a>
               </li>
-              <li>Kashmir, India</li>
+              <li>Emminerr World Pvt Ltd</li>
+              <li>Tral, Pulwama 192123, J&amp;K, India</li>
             </ul>
           </div>
         </div>
